@@ -1,0 +1,5 @@
+{
+  "name": "Math Solver AI",
+  "description": "Upload or capture a photo of a math problem to get instant, step-by-step solutions powered by Gemini AI.",
+  "requestFramePermissions": ["camera"]
+}
